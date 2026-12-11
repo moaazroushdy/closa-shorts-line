@@ -1,0 +1,94 @@
+{
+ "slug": "f2-price",
+ "vo": "/downloads/speech-20261211-145331-f4500b2e.wav",
+ "out": "/downloads/closa-film2-price.mp4",
+ "images": [
+  "/downloads/f2b-1-mall.png",
+  "/downloads/f2b-2-phone.png",
+  "/downloads/f2b-3-board.png",
+  "/downloads/f2b-4-market.png",
+  "/downloads/f2b-5-call.png",
+  "/downloads/f2b-6-roof.png"
+ ],
+ "lines": [
+  {
+   "ar": "الغلط مش في السعر.",
+   "em": "السعر"
+  },
+  {
+   "ar": "المشكلة إنه مش شايف القيمة.",
+   "em": "القيمة"
+  },
+  {
+   "ar": "القيمة مش كلام، القيمة دليل.",
+   "em": "دليل"
+  },
+  {
+   "ar": "وريه نتيجة حد زيه.",
+   "em": "نتيجة"
+  },
+  {
+   "ar": "واسأله هو يحسب الفرق.",
+   "em": "الفرق"
+  },
+  {
+   "ar": "اللي بيبيع صح بيخلي العميل يشتري نفسه.",
+   "em": "نفسه"
+  }
+ ],
+ "cards": [
+  {
+   "left": "السعر",
+   "right": "القيمة",
+   "pos": "tr"
+  },
+  null,
+  {
+   "left": "كلام",
+   "right": "دليل",
+   "pos": "tl"
+  },
+  null,
+  {
+   "left": "إنت تشرح",
+   "right": "هو يحسب",
+   "pos": "tr"
+  },
+  null
+ ],
+ "cams": [
+  [
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "A"
+  ],
+  [
+   "A",
+   "C"
+  ],
+  [
+   "B",
+   "A"
+  ],
+  [
+   "A",
+   "C"
+  ],
+  [
+   "C",
+   "B"
+  ]
+ ],
+ "turn": 5,
+ "places": [
+  "mall",
+  "office",
+  "meeting room",
+  "market",
+  "desk",
+  "rooftop"
+ ]
+}

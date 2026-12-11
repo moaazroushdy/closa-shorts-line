@@ -1,0 +1,111 @@
+# A character-led Shorts line you can actually run
+
+This is the working kit behind one Arabic YouTube Shorts channel: a single recurring
+character, a measured visual grammar, and a gate that reads the finished file and refuses
+it if it does not measure up. It is not a prompt pack. There are no prompt dumps in here.
+There is a production line: a spec goes in, a gated film comes out, and every number in the
+gate was read off the encoded file, not estimated.
+
+If you have a channel, a topic and no team, you can run this. One film is about four
+minutes of compute after the stills and the voice-over exist.
+
+## What it produces
+
+A 15-20 second vertical film, 1080x1920 at 30 fps, with:
+
+- one recurring character whose face stays the same because every still is generated from
+  a single reference image, never from text alone;
+- kinetic Arabic captions in 2-4 word chunks that break on meaning, with one gold turn
+  word per chunk;
+- a camera that never sits still: three virtual angles cut from one 2K still, a picture
+  reset at least every 2.5 seconds;
+- three audio layers: the voice, a low bed under it, and punctuation on the cuts;
+- a gate verdict measured on the delivered file.
+
+`assets/` holds two stills from a film built with this kit, so you can see the look before
+you run anything.
+
+## Why this is different from a prompt collection
+
+**The grammar is measured, not assumed.** `workflows/measured-grammar.md` records the
+numbers read off a reference Short that already works: 15.18 s long, six caption beats,
+the photo occupying the top 60.2% of the frame, a flat band below it, a gold rule at
+y=813 with 60 px margins, a 52 px Arabic cap height over a 22 px English subline, voice
+only, no music. Our first film built to that grammar matched every element within 2 px.
+
+**The gate reads the file.** `pipeline/audit.py` opens the delivered mp4 and measures:
+length, first motion, longest still, the gap between visual resets, frame-0 ink, caption
+safe zone, loudness and true peak, whether every picture change carries a sound onset,
+letterboxing, whole-frame and picture-only freezes, voice dead air on the voice stem, and
+whether her face is in frame in every beat. A film that fails is not delivered.
+
+**The character is a system, not a lucky prompt.** `SKILL.md` carries the identity anchor
+block that must be pasted verbatim, the wardrobe rules, ten action scenes with the camera
+behaviour for each, ten places with the idea each one carries, and an honest log of where
+identity drifted across a ten-scene run.
+
+**The rules that shape a film are sourced.** `workflows/shorts-distribution.md` holds
+twelve distribution rules with a strength label and a link for each, and a separate list
+of the folklore that must never become a gate number.
+
+## Run it
+
+You need Python 3 with Pillow, numpy and ffmpeg on the path, plus a way to generate stills
+and a voice-over. The kit assumes an image-edit model that accepts a reference image, and
+speech generation. It does not assume a video model, and that is a real limit: see below.
+
+```
+pipeline/
+  make_film_v2.py   one command: voice in, beat grid, render, mix, gate
+  render_v2.py      the lane itself: scrim, kinetic captions, three cameras, proof cards
+  audio_v2.py       three-layer mix, two-pass loudness to -14 LUFS
+  chunker.py        meaning-aware Arabic caption chunking
+  compose.py        one still plus one line pair to a finished frame (the older band lane)
+  audit.py          the gate, measured on the delivered file
+  spec.example.json a complete spec: six lines, six stills, cards, cameras
+```
+
+A film is a spec and one command:
+
+```bash
+python3 pipeline/make_film_v2.py spec.json
+```
+
+The spec is six lines of copy, six stills, a voice-over path, the camera per beat and any
+proof card. Everything else is the lane.
+
+## The order that matters
+
+1. Three candidate hooks, each with an archetype. Pick one before a frame exists.
+2. A costume brief per beat: garment and cut, colours, fabric, why it fits this film, which
+   place it belongs in. Two films in a row may not open in the same outfit.
+3. Places chosen for what they make the viewer feel, never a default desk.
+4. Six stills, all generated from one reference image.
+5. The voice-over, then the beat grid from its own phrases.
+6. Render, mix, gate.
+7. A contact sheet inspected at 360 px, a muted watch, a phone-speaker watch.
+8. The pinned comment written before publish.
+
+## What this kit cannot do
+
+- **No lip-sync.** There is no video model in the chain, so the character does not move her
+  mouth to the words. Motion is a deliberate push, sway and punch built into the render.
+  The reference this was modelled on uses generated video; that is the one gap money or a
+  video model closes.
+- **The stills cost generation calls.** Six per film. Identity holds because of the single
+  reference image, not because it is free.
+- **No music library.** The bed is synthesised procedurally so nothing is licensed.
+
+## Honest state
+
+One film from this line is published, and its gate verdict, its measured numbers and its
+transcript are recorded. Two more are built and gated. Nothing here claims a result the
+channel has not earned: a rule is only called working after the platform's own numbers
+exist for the films that used it, and `workflows/shorts-distribution.md` says exactly which
+numbers those are.
+
+## Licence and use
+
+Take it, run it, change it. If you publish films made with it, the only thing asked is that
+you keep the gate honest: measure the delivered file, and do not report a number you did
+not read.
