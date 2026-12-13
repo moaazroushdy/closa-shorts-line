@@ -212,3 +212,23 @@ spec.json  ->  make_film.py  ->  mp4 + gate verdict
 
 A new film is: six lines of copy, six stills from this file's scene table, one Aoede
 voice-over, then one command.
+
+## 8. Evidence tags, and the voice check
+
+**Every rule in this lane says where it came from.** One of three marks on the rule itself:
+`[مصدر]` a named source with a link and the read date, `[ممارسة]` a working rule measured on this channel
+or set by the owner, `[فرضية]` a guess that is never quoted to him as fact and never becomes a gate
+threshold. A rule with no mark is not ready. Ported from `Roushdy-Hegazy/animation-studio` (MIT, forked
+13 Dec 2026) and the same rule as `shorts-studio`'s `skills/studio-standard/references/evidence-tags.md`.
+
+Two consequences for this lane:
+1. `references/gate-rules.json` is generated, and it carries no evidence field yet. Its own generator
+   (`skills/build_rules.py` in the source repo) is not in this repo, and its `library` entries point at
+   `/downloads/studio/skills/...` paths that do not exist here, so the file cannot be regenerated from
+   this repo as it stands. Until it can, the marks live in the skills and not in the gate.
+2. A number from `closa-grammar.md` is `[ممارسة]`: it was measured on dfovKwC4znM and on this channel's
+   own films. A number from another channel's survey is not, and does not enter the grammar.
+
+**The voice check** is in `references/narration-and-casting.md`: how a flat read is measured, why this
+lane keeps one voice where a kids lane would demand two, and which of those thresholds are still
+`[فرضية]` here.
