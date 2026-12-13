@@ -193,7 +193,7 @@ cycle; a rule that loses its numbers is deleted, and its numbers are kept.
 the top 60.2%, flat band rgb(10,14,24) below, gold rule rgb(204,178,93) at y=1215 with
 90 px margins, Arabic headline in Cairo Bold at 78 px cap height (shrinking to fit 900 px
 width, never below 52), English subline in Poppins Medium at 34 px, rgb(214,194,111).
-Loudness -15.5 to -16 LUFS, true peak -1.5 dBFS. Full numbers and the reference frame
+Loudness about -14 LUFS integrated, true peak at or under -1.0 dBTP: -14 is the observed point where YouTube turns loud audio down, not a published target, because YouTube publishes no loudness figure (support.google.com/youtube/answer/16619284). The earlier "-15.5 to -16 LUFS" line had no population behind it and is gone; the only measurement this lane has is -14.8 LUFS on the first lane-2 film, inside the -14 aim. Full numbers and the reference frame
 comparison: `references/closa-grammar.md`.
 
 ## 7. Pipeline
