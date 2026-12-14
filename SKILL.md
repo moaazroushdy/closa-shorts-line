@@ -232,3 +232,13 @@ Two consequences for this lane:
 **The voice check** is in `references/narration-and-casting.md`: how a flat read is measured, why this
 lane keeps one voice where a kids lane would demand two, and which of those thresholds are still
 `[فرضية]` here.
+
+## Emotional voice storytelling (2026-12-14, mandatory)
+`references/emotional-voice-storytelling.md` — the voice reacts with
+feeling while telling the story: emotion-arc mapping per beat,
+character-emotion description while speaking (inner state, body, breath,
+pace, pitch, volume, pauses, emphasis), a voice-direction sheet per film,
+brain-immersion mechanics and 7/7 QC. Load it before writing or recording
+any Lamis line; declare lane, emotion arc (one peak, real contrast), sheet
+and peak emotion in the film plan. Egyptian Arabic delivery keeps the
+dialect honest: pause and breath carry what adjectives would fake.
