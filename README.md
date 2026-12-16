@@ -55,6 +55,11 @@ and a voice-over. The kit assumes an image-edit model that accepts a reference i
 speech generation. It does not assume a video model, and that is a real limit: see below.
 
 ```
+demand/
+  pull.py           today's search demand for this lane, four free sources, no estimates
+  SKILL.md          what each source measures, and how a phrase becomes the title and the hook
+  seeds.json        the phrases people type, in their words, not ours
+  niche.json        what counts as this channel's territory, and what is excluded from topic choice
 pipeline/
   make_film_v2.py   one command: voice in, beat grid, render, mix, gate
   render_v2.py      the lane itself: scrim, kinetic captions, three cameras, proof cards
@@ -76,7 +81,8 @@ proof card. Everything else is the lane.
 
 ## The order that matters
 
-1. Three candidate hooks, each with an archetype. Pick one before a frame exists.
+0. The phrase. Run `python3 demand/pull.py --seeds demand/seeds.json --niche demand/niche.json --geo EG --out demand/<date>.json` and pick the phrase this film is about from what came back, spelled as the file spells it. The three hooks in step 1 and the title are written on that phrase. A film whose subject no source measured is a film about us, not about the viewer. `demand/SKILL.md` says what each source measures and what none of them can: no free source returns search volume, so no volume is ever written down.
+1. Three candidate hooks, each with an archetype, each built on the phrase from step 0. Pick one before a frame exists.
 2. A costume brief per beat: garment and cut, colours, fabric, why it fits this film, which
    place it belongs in. Two films in a row may not open in the same outfit.
 3. Places chosen for what they make the viewer feel, never a default desk.
