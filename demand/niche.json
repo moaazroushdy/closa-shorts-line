@@ -1,0 +1,5 @@
+{
+  "note": "Closa sells face-to-face selling and closing to Egyptian shop owners and salespeople. Terms that ride the word 'selling' but point at a different job are kept in the file and excluded from topic choice, never deleted.",
+  "terms": ["بيع", "مبيعات", "سيلز", "عميل", "تسويق", "اقناع", "اعتراض", "كورس", "خدمه العملاء", "البائع", "مندوب"],
+  "exclude": ["امازون", "بالعموله", "عقاري", "عقارات", "ملابس", "شحن", "وظائف", "توظيف", "دروبشيبينج", "كريبتو", "فوركس", "تداول", "نون", "بيس"]
+}

@@ -1,0 +1,39 @@
+{
+  "trends": {
+    "source_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=EG&gprop=youtube",
+    "read_at": "2026-12-16T12:34:07+02:00",
+    "measures": "Google Trends relative interest 0-100 inside each compared set, YouTube Search property, Egypt, past 7 days (169 hourly points). Read in the signed-in cloud browser from the page's own explore and widgetdata responses; two comparisons of five terms each.",
+    "geo": "EG",
+    "timeframe": "now 7-d",
+    "rows": [
+      {"query": "البيع", "mean_interest": 6.5, "peak_interest": 70,
+       "related": [{"query": "عقد البيع", "value": 100}, {"query": "البيع على امازون", "value": 99}, {"query": "البيع على امازون مصر", "value": 66}, {"query": "فن البيع", "value": 48}, {"query": "مهارات البيع", "value": 43}],
+       "rising": [{"query": "عقد البيع", "formatted": "+60%"}, {"query": "البيع على امازون مصر", "formatted": "+60%"}]},
+      {"query": "مبيعات", "mean_interest": 1.1, "peak_interest": 100,
+       "related": [{"query": "مندوب مبيعات", "value": 100}]},
+      {"query": "ازاي ابيع", "mean_interest": 0.4, "peak_interest": 15},
+      {"query": "اقناع العميل", "mean_interest": 0.0, "peak_interest": 0},
+      {"query": "التعامل مع العميل", "mean_interest": 0.0, "peak_interest": 0},
+      {"query": "اعتراضات العملاء وكيفية الرد عليها", "mean_interest": 0.0, "peak_interest": 0},
+      {"query": "اقناع العميل بالشراء", "mean_interest": 0.3, "peak_interest": 50},
+      {"query": "التعامل مع العميل الغاضب", "mean_interest": 1.1, "peak_interest": 100},
+      {"query": "كورس مبيعات كامل", "mean_interest": 0.0, "peak_interest": 0}
+    ]
+  },
+  "studio_research": {
+    "source_url": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_research?search_query=%D8%A7%D9%84%D8%A8%D9%8A%D8%B9",
+    "read_at": "2026-12-16T12:35:28+02:00",
+    "measures": "YouTube Studio > Research, searched for the term with the Shorts filter and the outlier view: the videos in and around this channel's niche for that search, with channel, subscriber count, views and age as Studio showed them.",
+    "not": "how many people search the term. Studio's Research here ranks existing videos; it is not a search-volume table.",
+    "rows": [
+      {"query": "البيع", "outliers": [
+        {"title": "فن البيع", "channel": "لونـار", "subscribers": "4.15M", "views": "7.3M", "age": "1 year ago"},
+        {"title": "مهارة المبيعات", "channel": "Fouad Sidky - دروس في الفلوس", "subscribers": "130K", "views": "223K", "age": "3 years ago"},
+        {"title": "طريقة البيع بالاقناع النفسى", "channel": "Muhammad Gawish - محمد جاويش", "subscribers": "265K", "views": "69K", "age": "1 year ago"},
+        {"title": "البيع مش مهارة او موهبة", "channel": "Salah Abo Al-Majd", "subscribers": "13.1K", "views": "13K", "age": "1 year ago"},
+        {"title": "The 7-Step Sales Process", "channel": "Brian Tracy", "subscribers": "1.98M", "views": "1.3M", "age": "2 years ago"},
+        {"title": "طريقة البيع مع عميل مش قادر على السعر", "channel": "Muhammad Gawish - محمد جاويش", "subscribers": "265K", "views": "411K", "age": "3 years ago"}
+      ]}
+    ]
+  }
+}
