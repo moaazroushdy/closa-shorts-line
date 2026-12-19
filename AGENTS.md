@@ -44,3 +44,39 @@ silence per row fill. Bounded hill-climb tournament on list title, row
 order, fill timing; measure stayed/VVSA, APV/completion, rewatch, share/save
 vs comparable work, one variable per test. Evidence: Logan Forsyth breakdown
 (8.3M -> 43.9M creator-reported repost example, not controlled proof).
+
+<!-- virality-analyzer-gates:v1 -->
+## Virality Analyzer gates — BEFORE advice + AFTER final test (owner order 2026-12-19)
+
+Every video in this repo passes the measuring instrument twice. Analyzer:
+https://github.com/moaazroushdy/virality-analyzer-pipeline (embedded copy in
+viral-video-system `tools/virality-analyzer/`). This adds measurement; it
+never lowers any existing rule/gate in this repo — stricter rule wins.
+
+### BEFORE production (Stage 0 / packaging / script lock — advice loop)
+Once title + thumbnail concept + script/plan exist, BEFORE render or
+generation spend:
+```bash
+python3 -m virality analyze --script script.txt --title "<title>" \
+  --thumb-text "<=4 words>" --platform shorts --out <package>/before/
+```
+Apply ranked fixes one lever at a time (bounded hill-climbing: micro
+3 candidates/1+1 rounds, standard beam 3, max 2 rounds/stage), re-score
+each lever, keep only gains above noise (~3 pts). Target >=75; 60-74 fix
+loop; <60 redesign premise/packaging before spending. Record BEFORE score
++ levers changed in the plan/brief.
+
+### AFTER production (final gate before publish — test)
+On the final mp4 with real title/thumbnail/transcript:
+```bash
+python3 -m virality analyze final.mp4 --title "<title>" \
+  --thumbnail thumb.png --thumb-text "<hook>" --transcript captions.srt \
+  --platform shorts --out <package>/after/
+```
+Exit code = gate: >=75 publish-eligible; 60-74 fix the ONE named lever,
+re-score once (max 3 final-whole rounds); <60 reject/rework; garbled
+Arabic veto at any score. Save report.md/json + contact sheet beside the
+video package. No publish without an AFTER report or a recorded owner
+override. After publishing, log predicted vs real (48h/7d) in the
+viral-video-system calibration log; weights change only above the
+500-view sample floor.
