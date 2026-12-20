@@ -42,3 +42,23 @@ description: Build a faceless cartoon channel where an AI coding agent draws and
 - صوت لكل شخصية مربوط آليًا، سماع الحوار وحده قبل التحريك، ملف توقيتات كلمات يُعاد توليده بعد أي قص، ثم جدول لقطات من الصوت. الكاميرا تتحرك فقط لمعلومة بصرية جديدة غير ظاهرة.
 - تقسيم فيلم طويل على جلستين متوازيتين بملفات مستقلة ومصدر شخصيات/عداد مشترك (مثال معلن 85+109=194 لقطة)، واختبار وحدة الشخصية بتقصيرها من المصدر وفحص ظهورها، واستمرارية آخر إطار/أول إطار بين المشاهد، واختبار حركات عامة متحركًا (انزلاق القدم لا يظهر في الثابت)، وإيقاف الرندر عند خطأ بنيوي وإصلاح الجزء المعيب فقط.
 - بصمة صوتية ثابتة لحدث متكرر (دقة قلب تُكتم عند توقف الزمن) فلا شرح كل مرة. زمن فيلم 12 دقيقة معلن: ~10 ساعات 49 دقيقة شاملًا مراجعة ورندر، وباقته هو 200$ فلا تستنتج إنتاجية باقة 20$ من تجربته.
+
+<!-- hook-taxonomy-mandatory:v1 -->
+## Hooks Mandatory (owner order 2026-12-20)
+Every video/output here MUST pass the hook gate
+(`skills/hook-taxonomy-mandatory/SKILL.md`, 36 hook types:
+anticipation, fake-out, danger, curiosity gap, incomplete list,
+process-first, before/after, impossible number, villain, confession,
+wrong-answer, countdown, comparison, shock, question, pattern
+interrupt, audio/text hooks, and more). No script/render without
+declared hook: types, source scene, Frame 0, 0-4 word text, first
+line, first sound, open question, stakes, partial/full payoff times.
+STORY LAW: open at the MOST EXCITING scene (cold open / in medias
+res), withhold its outcome, then rewind/continue and return to that
+scene for payoff; never setup/greeting/logo/title/definition first.
+Muted 2s: topic+stakes+question. Hill-climb 5-8 hook TYPES -> beam 3
+-> blind pairwise; partial payoff ~25%, re-hook 40-60%, full payoff +
+callback. Adaptation here: most-exciting-scene cold open for stories; anticipation/fake-out/danger where they fit; wisdom/verdict as payoff. Truth/Arabic veto;
+measure VVSA/stayed + APV/completion, predicted vs realised logged.
+Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
+claim, lead-magnet engagement, not proof); no hook guarantees virality.
